@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --color-neon: #20F000;
+  --color-black: #050505;
+  --color-dark-green: #001B08;
+  --color-white: #FFFFFF;
+  --color-grey: #BDBDBD;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--color-black);
+    color: var(--color-white);
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    overflow-x: hidden;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+.font-display-condensed {
+  font-family: "Antonio", "Oswald", "Barlow Condensed", sans-serif;
+}
+
+.font-script {
+  font-family: "Allura", cursive;
+}
+
+.font-heading {
+  font-family: "Inter", "Montserrat", sans-serif;
+}
+
+/* Giant background PORTFOLIO gradient matching the neon-to-dark-green vertical fade */
+.portfolio-backdrop-text {
+  background: linear-gradient(
+    180deg,
+    #26FF00 0%,
+    #20F000 32%,
+    #18B800 58%,
+    #0C5E02 78%,
+    #021C04 92%,
+    rgba(0, 27, 8, 0.12) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Subtle organic dark-emerald atmospheric glow matching reference */
+.hero-atmosphere {
+  background-color: #050505;
+  background-image:
+    radial-gradient(ellipse 38% 46% at 49% 12%, rgba(16, 138, 6, 0.56) 0%, rgba(0, 27, 8, 0.28) 46%, transparent 76%),
+    radial-gradient(ellipse 26% 52% at 0% 34%, rgba(18, 152, 6, 0.36) 0%, rgba(0, 27, 8, 0.20) 50%, transparent 78%),
+    radial-gradient(ellipse 26% 48% at 100% 30%, rgba(16, 132, 6, 0.30) 0%, rgba(0, 27, 8, 0.16) 50%, transparent 78%),
+    radial-gradient(ellipse 24% 40% at 96% 74%, rgba(20, 158, 6, 0.32) 0%, rgba(0, 27, 8, 0.12) 52%, transparent 78%),
+    radial-gradient(ellipse 28% 34% at 0% 98%, rgba(18, 128, 6, 0.24) 0%, transparent 70%),
+    linear-gradient(180deg, rgba(0, 27, 8, 0.38) 0%, rgba(5, 5, 5, 0) 44%, #050505 100%);
+}
