@@ -103,15 +103,31 @@ export default function ProjectsSection() {
                     </span>
                   </div>
 
-                  <a
-                    href={project.githubUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`View ${project.title} on GitHub`}
-                    className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-white/12 text-white/80 transition-colors duration-200 hover:border-[#20F000] hover:bg-[#20F000] hover:text-[#050505]"
-                  >
-                    <ArrowUpRight className="h-4 w-4" strokeWidth={2.2} />
-                  </a>
+                  <div className="flex items-center gap-2">
+                    {project.liveUrl && (
+                      <a
+                        href={project.liveUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`Open ${project.title} live app`}
+                        className="inline-flex items-center gap-1 rounded-lg border border-[#20F000]/40 px-2.5 py-1.5 text-[11px] font-medium text-[#20F000] transition-colors duration-200 hover:bg-[#20F000] hover:text-[#050505]"
+                      >
+                        Live app
+                        <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={2.2} />
+                      </a>
+                    )}
+                    {project.githubUrl && (
+                      <a
+                        href={project.githubUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`View ${project.title} on GitHub`}
+                        className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-white/12 text-white/80 transition-colors duration-200 hover:border-[#20F000] hover:bg-[#20F000] hover:text-[#050505]"
+                      >
+                        <ArrowUpRight className="h-4 w-4" strokeWidth={2.2} />
+                      </a>
+                    )}
+                  </div>
                 </div>
 
                 {/* Title & Subtitle */}

@@ -4,12 +4,14 @@ export const PROFILE = {
   location: 'Vijayawada, Andhra Pradesh, India',
   phone: '+91-8688846631',
   phoneHref: 'tel:+918688846631',
+  whatsappUrl: 'https://wa.me/918688846631',
   email: 'vedullaguruteja@gmail.com',
   emailHref: 'mailto:vedullaguruteja@gmail.com',
   githubUrl: 'https://github.com/guruteja03',
   githubLabel: 'github.com/guruteja03',
   linkedinUrl: 'https://linkedin.com/in/vedulla-guruteja',
   linkedinLabel: 'linkedin.com/in/vedulla-guruteja',
+  instagramUrl: 'https://www.instagram.com/ft.guruuuh/',
   resumeUrl: '/Vedulla_Guruteja_Resume.pdf',
   availability: 'Open to Internships & Placement Opportunities',
   summary:
@@ -72,7 +74,8 @@ export const PROJECTS = [
     title: 'CampusGURU',
     subtitle: 'AI-Powered College Knowledge Assistant',
     category: 'AI & Computer Vision',
-    githubUrl: 'https://github.com/guruteja03',
+    githubUrl: 'https://github.com/guruteja03/CampusGURU',
+    liveUrl: 'https://guruteja03-campusguru-app-q65ytv.streamlit.app/',
     summary:
       'A Python Retrieval-Augmented Generation (RAG) assistant that answers natural-language questions grounded in uploaded college PDF documents.',
     highlights: [
@@ -122,7 +125,7 @@ export const PROJECTS = [
     title: 'AI-Based Traffic Management System',
     subtitle: 'Computer Vision Density Estimation & Adaptive Signals',
     category: 'AI & Computer Vision',
-    githubUrl: 'https://github.com/guruteja03',
+    githubUrl: 'https://github.com/guruteja03/AI-BASED-TRAFFIC-MANAGEMENT-SYSTEM-',
     summary:
       'A real-time computer vision pipeline using Python and OpenCV to detect vehicles, estimate lane density, and adapt intersection signal timing.',
     highlights: [
@@ -130,6 +133,22 @@ export const PROJECTS = [
       'Designed adaptive signal-timing logic that adjusts intersection signal durations based on traffic density.',
     ],
     tech: ['Python', 'OpenCV', 'NumPy', 'Computer Vision'],
+  },
+  {
+    id: 'tribal-connect',
+    index: '04',
+    title: 'Tribal Connect',
+    subtitle: 'Handicraft Marketplace Platform',
+    category: 'Backend & Full Stack',
+    githubUrl: 'https://github.com/guruteja03/Tribal-Connect',
+    summary:
+      'A full-stack marketplace enabling tribal artisans to list, showcase, and sell handcrafted products online.',
+    highlights: [
+      'Built a full-stack marketplace for tribal artisans to showcase and sell handcrafted products.',
+      'Designed REST API workflows for product management, authentication, and user interactions.',
+      'Developed a responsive React.js frontend and deployed the application on Vercel.',
+    ],
+    tech: ['React.js', 'Node.js', 'JavaScript', 'REST APIs', 'Vercel'],
   },
 ]
 
@@ -174,12 +193,11 @@ export const SKILL_GROUPS = [
     index: '05',
     title: 'AI & Machine Learning',
     items: [
+      'Machine Learning Fundamentals',
+      'Large Language Models (LLMs)',
+      'Generative AI Fundamentals',
       'Retrieval-Augmented Generation (RAG)',
-      'Embeddings',
-      'Semantic Search',
-      'Computer Vision',
-      'OpenCV',
-      'NumPy',
+      'Computer Vision (YOLO, OpenCV)',
     ],
   },
   {
@@ -193,5 +211,10 @@ export const SKILL_GROUPS = [
       'Jupyter Notebook',
       'Google Colab',
     ],
+  },
+  {
+    index: '07',
+    title: 'Data Analysis',
+    items: ['Pandas', 'NumPy', 'Seaborn', 'Exploratory Data Analysis (EDA)'],
   },
 ]

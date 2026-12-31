@@ -69,7 +69,7 @@ export default function ContactSection() {
             </div>
 
             <div className="mt-7">
-              <SocialLinks />
+              <SocialLinks showWhatsApp showInstagram />
             </div>
           </div>
 
